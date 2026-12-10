@@ -4,7 +4,6 @@ a short game made in unity about "nudging" the ball towards the bowling pins
 
 ## how to play
 press space to nudge the ball in the direction of the arrow, knock down every pin to advance levels
-playing link:
 
 ## demo
 https://play.unity.com/en/games/8c2dce9f-b6e2-4044-9f65-2715848c0de5/webbuild
